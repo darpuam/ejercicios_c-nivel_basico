@@ -1,0 +1,14 @@
+C:\Users\labc205\source\repos\EjerciciosBasicos\bin\Debug\net8.0\EjerciciosBasicos.exe
+C:\Users\labc205\source\repos\EjerciciosBasicos\bin\Debug\net8.0\EjerciciosBasicos.deps.json
+C:\Users\labc205\source\repos\EjerciciosBasicos\bin\Debug\net8.0\EjerciciosBasicos.runtimeconfig.json
+C:\Users\labc205\source\repos\EjerciciosBasicos\bin\Debug\net8.0\EjerciciosBasicos.dll
+C:\Users\labc205\source\repos\EjerciciosBasicos\bin\Debug\net8.0\EjerciciosBasicos.pdb
+C:\Users\labc205\source\repos\EjerciciosBasicos\obj\Debug\net8.0\EjerciciosBasicos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\labc205\source\repos\EjerciciosBasicos\obj\Debug\net8.0\EjerciciosBasicos.AssemblyInfoInputs.cache
+C:\Users\labc205\source\repos\EjerciciosBasicos\obj\Debug\net8.0\EjerciciosBasicos.AssemblyInfo.cs
+C:\Users\labc205\source\repos\EjerciciosBasicos\obj\Debug\net8.0\EjerciciosBasicos.csproj.CoreCompileInputs.cache
+C:\Users\labc205\source\repos\EjerciciosBasicos\obj\Debug\net8.0\EjerciciosBasicos.dll
+C:\Users\labc205\source\repos\EjerciciosBasicos\obj\Debug\net8.0\refint\EjerciciosBasicos.dll
+C:\Users\labc205\source\repos\EjerciciosBasicos\obj\Debug\net8.0\EjerciciosBasicos.pdb
+C:\Users\labc205\source\repos\EjerciciosBasicos\obj\Debug\net8.0\EjerciciosBasicos.genruntimeconfig.cache
+C:\Users\labc205\source\repos\EjerciciosBasicos\obj\Debug\net8.0\ref\EjerciciosBasicos.dll
